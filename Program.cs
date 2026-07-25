@@ -82,6 +82,8 @@ using (var scope = app.Services.CreateScope())
 }
 
 // Configure the HTTP request pipeline.
+app.UseDeveloperExceptionPage(); // Debugging 500 error
+
 // Always enable Swagger for this project so user can manage data
 app.UseSwagger();
 app.UseSwaggerUI();
